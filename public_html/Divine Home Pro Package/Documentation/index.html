@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Viavi - News, Magazine, Blog Script | Documentation">
+<meta name="author" content="Viavi - News, Magazine, Blog Script">
+<title>Divine Home - Real Estate Pro | Documentation</title>
+<link href="css/font-awesome.min.css" rel="stylesheet">
+<link href="css/bootstrap.min.css" rel="stylesheet">
+<link href="css/main.css" rel="stylesheet">
+<link href='https://fonts.googleapis.com/css?family=Raleway:400,800,700,300,500,600' rel='stylesheet' type='text/css'>
+</head>
+
+<body>
+<div id="wrapper"> 
+  
+  <!-- Sidebar -->
+  <div id="sidebar-wrapper">
+    <ul class="sidebar-nav">
+      <li class="sidebar-brand"> <a href="index.html"><strong>Divine Home Pro</strong></a> </li>
+      
+      <li><a href="#installation">Installation</a> </li>
+      
+      <li><a href="#configuration">Site Configuration</a> </li>
+
+      <li><a href="#mailconfig"> Mail Configuration</a> </li>
+
+      <li><a href="#recaptcha"> reCaptcha Configuration</a> </li>
+
+      <li><a href="#stripe_conf"> Stripe Configuration</a> </li>
+      
+      <li><a href="#properties"> Properties Management</a> </li>
+      
+      <li><a href="#inquiries"> Inquiries Management</a> </li> 
+      
+      <li><a href="#slider"> Slider Management</a> </li>
+      
+      <li><a href="#testimonials"> Testimonials Management</a> </li>      
+      
+      <li><a href="#files"> Files Structure</a> </li>
+
+      <li><a href="#faq"> FAQ</a> </li>
+      
+      <li><a href="#license"> License</a> </li>
+      
+    </ul>
+    <div class="copy-rights"> <span>Copyright © 2018 All Rights Reserved </div>
+  </div>
+  
+  <!-- Page content -->
+  <div id="page-content-wrapper">
+    <div class="content-header"> <a id="menu-toggle" href="#" class="btn btn-default"> <span class="fa fa-bars"></span> </a>
+      <h1 id="GettingStarted">Divine Home - Real Estate Pro | Documentation </h1>
+    </div>
+    <!-- Keep all page content within the page-content inset div! -->
+    <div class="page-content inset">
+    
+      <div id="installation">
+        <div class="row">
+          <div class="col-md-12">
+          	<h3>Installation</h3>
+          	<h4>Server Requirements</h4>
+            <p class="lead">Checking to ensure that your web host have the minimum requirements to run Real Estate script.</p>
+            <ol>
+	          <li>PHP &gt;= 7.0.0</li>
+	          <li>PDO PHP Extension</li>
+	          <li>OpenSSL PHP Extension</li>
+	          <li>Mbstring PHP Extension</li>
+	          <li>Tokenizer PHP Extension</li>
+	          <li>GD PHP Extension </li>
+	          <li>Fileinfo PHP Extension </li>
+	          <li>Zip PHP Extension </li>
+            <li>XML PHP Extension </li>
+	        </ol>
+            
+             <h3>The following quick steps show how the installation progress. </h3>
+            
+            <h3>Unzip and Upload</h3>
+            <p class="lead">Extract the archive you have downloaded from CodeCanyon. Copy all files from <b>laravel_divine_home_pro</b> folder and upload to your server.</p>
+            <p><b>Note:</b> If you setup script on sub folder than you have to run with public e.g. http//example.com/laravel_divine_home_pro/public<br/>If you run script on root or sub domain than no need to run with public </p>
+            <p>&nbsp;</p> 
+
+            <h2>One-Click Installation</h2>
+            <p>&nbsp;</p> 
+            <h3>Step 1 - Open Installation Wizard</h3> 
+            <p class="lead">If you have all requirements on your server so system will redirect you to install wizard page. <b>If wizard did not show up then please check <a href="#faq">FAQ tab</a> and find your answer. </b></p> 
+            <p>http//example.com/install</p>          
+            <p><img src="img/install_1.png"></p>      
+            <p>&nbsp;</p> 
+            <h3>Step 2 - Check Server Requirements</h3>
+           
+            <p class="lead">Next step checking requirements. All requirements must be green. If you have red with one of them. Please check your php.ini or cpanel/whm php configuration for it. If you can not find any configuration about that. Please contact with your provider.</p>    
+            <p><img src="img/install_2.png"></p>
+            <p>&nbsp;</p> 
+
+            <h3>Step 3 - Check Directories Permissions</h3> 
+             <p class="lead">On this step, Our installer will check of permissions of directories. If any listed folder is not writable. Please make writable and go to next</p>
+			      <p><img src="img/install_3.png"></p>
+            
+            <p>&nbsp;</p> 
+            <h3>Step 4 - Database Configuration</h3>
+             <p class="lead">First step, you need to type your database details here.</p> 
+              <code>
+                DB_HOST= Usualy It should be "localhost"<br>
+                DB_DATABASE= Database name you created<br>
+                DB_USERNAME= Mysql server login username<br>
+                DB_PASSWORD= Mysql server login password<br>
+              </code> <br>
+              <p>Okay, If you type all fields then click on <b>Save .env</b> button and then after click on <b>Save and Install</b> next step</p>
+               
+            <p><img src="img/install_4.png"></p>
+            <p>&nbsp;</p> 
+            <h3>Step 5 - Final Step</h3>
+            <p class="lead">That is it! All the necessary things automatically created by the wizard. Now you can exit the wizard and follow the introductions for admin panel.</p>
+              <p class="lead">Go to http://yoursite.com/admin after successfully installed</p>
+              <p class="lead"><b>We created an admin account for you by default</b><br/><br/>
+                <b>Email:</b> admin@gmail.com<br/>
+                <b>Pass:</b> admin
+              </p><br/>
+              <p><img src="img/install_5.png"></p>
+
+              <p>&nbsp;</p> 
+             <h2>Manually Installation</h2> 
+              <p class="lead">Many hosting server not give permission to setup database with one click installation so that time you have to set up manually</p>
+
+              <h4>The following quick steps show how the manually installation progress. </h4>
+
+              <h3>Step 1 - Database Configuration</h3>
+             <p class="lead">you need to set your database details in .env file.<b>If you did't know where is env file then please check <a href="#files">File Structure</a></p> 
+              <code>
+                DB_HOST= Usualy It should be "localhost"<br>
+                DB_DATABASE= Database name you created<br>
+                DB_USERNAME= Mysql server login username<br>
+                DB_PASSWORD= Mysql server login password<br>
+              </code> <br>
+
+              <h3>Step 2 - Set Directories Permissions</h3> 
+             <p class="lead">On this step, If any listed folder is not writable. Please make writable and set folder permission 775</p>
+            <p><img src="img/install_manually_1.png"></p>
+
+            <p>&nbsp;</p> 
+            <h3>Step 3 - Import Database</h3>
+            <p class="lead">Open your server phpmyadmin and select you database. Then import the database from the db folder (Divine Home Pro Package\laravel_divine_home_pro\db).</p>
+
+              <p>&nbsp;</p> 
+            <h3>Step 4 - Final Step</h3>
+            <p class="lead">That is it!.</p>
+              <p class="lead">Go to http://yoursite.com/admin</p>
+              <p class="lead"><b>Admin account has been create by default</b><br/><br/>
+                <b>Email:</b> admin@gmail.com<br/>
+                <b>Pass:</b> admin
+              </p><br/>
+
+             <h2>Live Installation Video</h2>
+              
+             <iframe width="650" height="350" src="https://www.youtube.com/embed/hkSOMqokZXY?rel=0&amp;showinfo=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+      
+      <div id="configuration">
+        <div class="row">
+          <div class="col-md-12">
+          	<h3>Configuration</h3> 
+            <p class="lead">When your installation is complete, it’s time to configure. </p>
+
+			<p class="lead">To set the site name, logo,footer widgets etc. go to Admin > Settings > General Settings.</p>
+            
+            <strong>Main Configuration</strong>
+            <p>Following informations needed to be updated.</p>
+            <ul>
+		      
+		      <li>Site Logo - Pick a png logo.</li>
+		      <li>Site Favicon - Favicons like site icon. Pick a png icon</li>
+		      <li>Site name - Your site name and this is important for search engines</li>
+		      <li>Site email - When we send email that email shown to user.</li>
+		      <li>Site Description - Type some detail about your site.</li>
+		       
+		      
+		    </ul>
+            <strong>You can also configure Analytics, Disqus code and etc in here. </strong>
+            
+          </div>
+        </div>
+      </div>
+            <div id="mailconfig">
+        <div class="row">
+          <div class="col-md-12">
+            <h3>Mail Configuration</h3> 
+            <p class="lead">So if you want to enable mail sending. Please open your <strong>.env</strong> file on your site main directory. <b>If you did't know where is env file then please check <a href="#files">File Structure</a></p>
+      <p><strong>Here's the final results must be like this</strong></p>
+       
+              <pre>
+            MAIL_DRIVER=smtp<br>
+            MAIL_HOST=mail.yoursitename.com<br>
+            MAIL_PORT=25<br>
+            MAIL_USERNAME=your site mail address<br>
+            MAIL_PASSWORD=mail password<br>
+            MAIL_ENCRYPTION=<br>
+          </pre> 
+             <p class="lead">If you have problem with mailing with this setup than please contact your provider with those variables and ask correct info: </p>
+             
+             <p>You can use gmail smtp too. Use like this;</p>
+               <pre>
+            MAIL_DRIVER=smtp<br>
+            MAIL_HOST=smtp.gmail.com<br>
+            MAIL_PORT=587<br>
+            MAIL_USERNAME=your gmail address<br>
+            MAIL_PASSWORD=your gmail password<br>
+            MAIL_ENCRYPTION=tls<br>
+          </pre>
+       
+       <p class="lead">If you have problem with mailing with gmail setup than please try to get Google app password and use that password as your gmail pass on MAIL_PASSWORD variable: </p>
+       <a target="_blank" href="https://security.google.com/settings/security/apppasswords">https://security.google.com/settings/security/apppasswords</a>
+          
+          </div>
+        </div>
+      </div> 
+      
+      <div id="recaptcha">
+        <div class="row">
+          <div class="col-md-12">
+            <h3>reCaptcha Configuration</h3>              
+      <p class="lead">Set NOCAPTCHA_SECRET and NOCAPTCHA_SITEKEY value in .env file. <b>If you did't know where is env file then please check <a href="#files">File Structure</a></p>
+       
+              <pre>
+                NOCAPTCHA_SECRET=secret-key<br/>
+                NOCAPTCHA_SITEKEY=site-key
+              </pre> 
+             
+       <p class="lead">You can obtain them from <a target="_blank" href="https://www.google.com/recaptcha/admin">here</a></p>
+        
+          </div>
+        </div>
+      </div>
+
+      <div id="stripe_conf">
+        <div class="row">
+          <div class="col-md-12">
+            <h3>Stripe Configuration</h3>              
+      <p class="lead">Now you need to setup the Stripe API key, to do this open .env file, and set value</p>
+       
+              <pre>
+                STRIPE_KEY=xxxxx<br/>
+                STRIPE_SECRET=xxxxxxxx
+              </pre> 
+              
+
+              <p><b>Note:</b> If stripe api key not set then payment button not display </p>
+          </div>
+        </div>
+      </div>
+
+      <div id="properties">
+        <div class="row">
+          <div class="col-md-12">
+          	<h3>Properties</h3> 
+            <p class="lead">When you go inside the properties pages on the panel, you will see actions appear on the last table column. </p>
+			
+			<ul> 
+      		<li> <b>Publish/Unpublish</b>
+         	 <br> Publish to view the properties, Unpublish to mark as pending to properties.</li> 
+      		<li> <b>Featured Properties </b> <br> All featured properties are shown on the featured page.</li> 
+      		
+      		<li> <b>Editing</b> <br> If you click edit you will taken to where you can edit the properties. This functions exactly the same as adding a properties. You have access to edit all properties. </li>
+      		
+      		 <li> <b>Delete</b> <br> As expected, the properties will delete permanently with entire entries and image etc. </li>
+      		  
+       
+    </ul>
+			
+		 	 <ul>
+			 	<li><img src="img/properties.png" width="950"></li>
+			 </ul>	 
+             
+          </div>
+        </div>
+      </div>	
+      
+      <div id="inquiries">
+        <div class="row">
+          <div class="col-md-12">
+          	<h3>Inquiries</h3> 
+            <p class="lead">When you go inside the inquiries page on the panel, you will see properties inquiries. </p>
+			
+			 <ul>
+			 	<li><img src="img/inquiries.png" width="950"></li>
+			 </ul>
+			
+		 	 	 
+             
+          </div>
+        </div>
+      </div>
+      
+      <div id="slider">
+        <div class="row">
+          <div class="col-md-12">
+          	<h3>Slider</h3> 
+            <p class="lead">When you go inside the slider page on the panel, you will manage all slides.</p>
+			<strong>Adding or Edit Slide</strong>
+			 <p>You can add a new editor by filling out the fields:</p>
+            	<ul>
+            		           		
+            		<li><img src="img/slider.png" width="950"></li>
+            		 
+            	</ul>
+             
+          </div>
+        </div>
+      </div>
+      
+      <div id="testimonials">
+        <div class="row">
+          <div class="col-md-12">
+          	<h3>Testimonials</h3> 
+            <p class="lead">You will manage all client testimonials.</p>
+			<strong>Adding or Edit testimonial</strong>
+			 <p>You can add a new editor by filling out the fields:</p>
+            	<ul>
+            		           		
+            		<li><img src="img/testimonials.png" width="950"></li>
+            		 
+            	</ul>
+             
+          </div>
+        </div>
+      </div>
+    
+    <div id="files">
+        <div class="row">
+          <div class="col-md-12">
+            <h3>File Structure</h3> 
+            <p class="lead"> .env and .htaccess configuration files are located here</p>
+            <code>laravel_divine_home_pro</code><br/>
+
+            <img src="img/files1.png" width="850">
+
+            <p class="lead">All layout files are located here</p>
+            <code>
+              laravel_divine_home_pro\resources\views
+            </code>
+            <img src="img/files2.png" width="850">
+       
+          </div>
+        </div>
+      </div>
+	  
+	  <div id="faq">
+        <div class="row">
+          <div class="col-md-12">
+          	<h3>Frequently Asked Questions (FAQ)</h3> 
+             <h4>Can I run on My Server?</h4>
+		      <p>If you have all requirements on your server then yes you can run!. Please check requirements <a href="#installation">Installation</a> tab</p>
+
+		    <h4>Can I use this on more than one domain?</h4>
+		      <p>First of all, please check Envato Help Page for it. <a target="_blank" href="http://codecanyon.net/licenses/standard">http://codecanyon.net/licenses/standard</a>  With purchase license you have one domain permission. You need to get another licenses for your another domians if you want to use on more than one domain. Its same rule for any Codecanyon iitem.</p>
+
+		      <h4>Issue: Parse error: syntax error, unexpected 'class' (T_CLASS), expecting &gt; identifier (T_STRING) or variable (T_VARIABLE) or '{' or '$' in</h4>
+		      <p>This means you do not have PHP 7.0.0 or newer version. Script needs PHP 7.0.0 or newer version.</p>
+
+		      <h4>Issue: I'm Getting 500 Server Error</h4>
+		      <p>It could be anything. Its a server error. Could be missing files <b>(check these files .env and .htacces)</b> Or missing server configuration.
+		        It may be permission issue too. If so please try to set 777 permission for storage and bootstrap folder and all folders and files on it.</p>
+             
+          </div>
+        </div>
+      </div>
+	  
+	  <div id="license">
+        <div class="row">
+          <div class="col-md-12">
+          	<h3>License</h3> 
+             <h4>Regular License</h4>
+		      <p>Use, by you or one client, in a single end product which end users <strong>are not</strong> charged for. The total price includes the item price and a buyer fee.</p>
+			<h4>Extended License</h4>
+		      <p>Use, by you or one client, in a single end product which end users <strong>can be</strong> charged for. The total price inresurces </p>
+		    
+             
+          </div>
+        </div>
+      </div>		 
+    </div>
+    <!--End of inner-content--> 
+  </div>
+</div>
+</div>
+
+<!-- JavaScript --> 
+<script type='text/JavaScript' src="js/jquery-1.11.1.min.js"></script> 
+<script type='text/JavaScript' src="js/bootstrap.min.js"></script> 
+<script type='text/JavaScript' src="js/common.js"></script> 
+
+<!-- Custom JavaScript for the Menu Toggle --> 
+<script>
+    $(document).ready(function() {
+        DocMaster.treeMenu();
+        DocMaster.sideToggle();
+        DocMaster.scrollToElement();
+    });
+    </script>
+</body>
+</html>
